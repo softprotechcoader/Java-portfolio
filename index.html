@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ayush Vaibhav – Full Stack Engineer | Angular 18, Java 21, Spring Boot, Azure DevOps">
+  <title>Ayush Vaibhav | Full Stack Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cur-dot" id="curDot"></div>
+  <div class="cur-ring" id="curRing"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <svg class="nav-logo-svg" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="nlg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00CFFF"/>
+              <stop offset="100%" stop-color="#0055CC"/>
+            </linearGradient>
+            <filter id="ng"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <polygon points="28,3 51,15.5 51,40.5 28,53 5,40.5 5,15.5" fill="#04091A" stroke="url(#nlg)" stroke-width="1.8" filter="url(#ng)"/>
+          <line x1="5" y1="15.5" x2="0" y2="12" stroke="#00B4FF" stroke-width="1.2" opacity="0.6"/>
+          <circle cx="0" cy="12" r="1.8" fill="#00B4FF"/>
+          <line x1="51" y1="40.5" x2="56" y2="43.5" stroke="#00B4FF" stroke-width="1.2" opacity="0.6"/>
+          <circle cx="56" cy="43.5" r="1.8" fill="#00B4FF"/>
+          <text x="28" y="34" font-family="Orbitron,monospace" font-size="13" font-weight="700" fill="url(#nlg)" text-anchor="middle" filter="url(#ng)">&lt;S/&gt;</text>
+        </svg>
+        <span class="brand-name">SoftproTech<em>coder</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nl">About</a></li>
+        <li><a href="#timeline" class="nl">Journey</a></li>
+        <li><a href="#skills" class="nl">Skills</a></li>
+        <li><a href="#projects" class="nl">Projects</a></li>
+        <li><a href="#certifications" class="nl">Certs</a></li>
+        <li><a href="#contact" class="nl nl-cta">Hire Me</a></li>
+      </ul>
+      <button class="nav-tog" id="navTog" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow-orb orb-1"></div>
+    <div class="hero-glow-orb orb-2"></div>
+
+    <div class="hero-content">
+      <!-- Big Hex Logo Mark -->
+      <div class="hero-mark">
+        <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg" class="hero-mark-svg">
+          <defs>
+            <linearGradient id="hlg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00CFFF"/>
+              <stop offset="100%" stop-color="#0044BB"/>
+            </linearGradient>
+            <filter id="hg"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <filter id="hg2"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <polygon points="55,5 101,29.5 101,79.5 55,104 9,79.5 9,29.5" fill="rgba(4,9,26,0.95)" stroke="url(#hlg)" stroke-width="2.2" filter="url(#hg)"/>
+          <polygon points="55,20 88,38 88,71 55,89 22,71 22,38" fill="none" stroke="#00B4FF" stroke-width="0.8" opacity="0.3"/>
+          <line x1="9" y1="29.5" x2="1" y2="24" stroke="#00B4FF" stroke-width="1.8" opacity="0.7"/>
+          <circle cx="1" cy="24" r="3" fill="#00B4FF" opacity="0.9"/>
+          <line x1="101" y1="79.5" x2="109" y2="85" stroke="#00B4FF" stroke-width="1.8" opacity="0.7"/>
+          <circle cx="109" cy="85" r="3" fill="#00B4FF" opacity="0.9"/>
+          <line x1="55" y1="5" x2="55" y2="0" stroke="#00B4FF" stroke-width="1.8" opacity="0.7"/>
+          <circle cx="55" cy="0" r="3" fill="#00B4FF" opacity="0.9"/>
+          <rect x="50" y="42" width="4" height="4" fill="#00B4FF" opacity="0.5" transform="rotate(45 52 44)"/>
+          <rect x="32" y="62" width="3.5" height="3.5" fill="#00B4FF" opacity="0.35" transform="rotate(45 33.75 63.75)"/>
+          <rect x="73" y="54" width="3.5" height="3.5" fill="#00B4FF" opacity="0.35" transform="rotate(45 74.75 55.75)"/>
+          <text x="55" y="68" font-family="Orbitron,monospace" font-size="25" font-weight="900" fill="url(#hlg)" text-anchor="middle" filter="url(#hg2)">&lt;S/&gt;</text>
+        </svg>
+      </div>
+
+      <div class="hero-avail">
+        <span class="avail-dot"></span>
+        Open to 3–5 YOE Opportunities &nbsp;·&nbsp; 30–45 Day Notice Negotiable
+      </div>
+
+      <h1 class="hero-name">
+        <span class="glitch" data-text="AYUSH VAIBHAV">AYUSH VAIBHAV</span>
+      </h1>
+
+      <div class="hero-role">
+        <span class="role-pre">I build&nbsp;</span>
+        <span id="typeTarget" class="type-text"></span><span class="type-cur">|</span>
+      </div>
+
+      <p class="hero-sub">
+        Full Stack Engineer at <strong>Cognizant</strong> &nbsp;·&nbsp; Promoted <strong>twice in 3 years</strong> &nbsp;·&nbsp;<br>
+        Powering <strong>1M+ US Healthcare subscribers</strong> with Java 21, Angular 18 &amp; Azure DevOps
+      </p>
+
+      <div class="hero-stats">
+        <div class="hs"><span class="hs-n" data-target="3">0</span><span class="hs-n">+</span><span class="hs-l">Yrs Exp</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs"><span class="hs-n">2×</span><span class="hs-l">Promoted</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs"><span class="hs-n">1M+</span><span class="hs-l">Users</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs"><span class="hs-n" data-target="25">0</span><span class="hs-n">+</span><span class="hs-l">APIs Built</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs"><span class="hs-n" data-target="20">0</span><span class="hs-n">+</span><span class="hs-l">Bugs Fixed</span></div>
+      </div>
+
+      <div class="hero-btns">
+        <a href="#contact" class="btn-p">Get In Touch</a>
+        <a href="#projects" class="btn-o">View Projects</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="sec">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">About Me</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-l reveal">
+          <div class="avatar-wrap">
+            <div class="avatar-hex">
+              <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="avlg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00CFFF" stop-opacity="0.15"/>
+                    <stop offset="100%" stop-color="#0044BB" stop-opacity="0.3"/>
+                  </linearGradient>
+                </defs>
+                <polygon points="50,5 92,27.5 92,72.5 50,95 8,72.5 8,27.5" fill="url(#avlg)" stroke="#00B4FF" stroke-width="1.5" opacity="0.6"/>
+              </svg>
+              <div class="avatar-initials">AV</div>
+            </div>
+            <div class="avatar-ring r1"></div>
+            <div class="avatar-ring r2"></div>
+          </div>
+          <div class="about-socials">
+            <a href="https://github.com/softprotechcoader/softprotechcoader" target="_blank" class="soc-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/ayush-vaibhav" target="_blank" class="soc-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <div class="about-r reveal">
+          <p class="about-p">I'm a <strong>Full Stack Software Engineer at Cognizant</strong>, Bengaluru — promoted <em>twice in 3 years</em> (PAT → PA → Associate) for delivering consistently high-quality, production-ready code.</p>
+          <p class="about-p">I specialize in building enterprise-grade applications with <strong>Angular 18, Java 21, Spring Boot</strong> and <strong>Azure DevOps</strong>. My current focus is on the intersection of enterprise engineering and <strong>AI/GenAI</strong> technologies — with hands-on experience in Spring AI and GitHub Copilot.</p>
+          <p class="about-p">My biggest professional achievement: maintaining a US Healthcare platform that processes enrollments for over <strong>1 million Medicare and Medicaid subscribers</strong> every month — with zero tolerance for downtime.</p>
+          <div class="about-pills">
+            <div class="a-pill">
+              <div class="ap-icon">&#9889;</div>
+              <div><strong>Zero-Defect Delivery</strong><br><small>No bugs shipped in own code</small></div>
+            </div>
+            <div class="a-pill">
+              <div class="ap-icon">&#129302;</div>
+              <div><strong>AI-Ready Engineer</strong><br><small>Spring AI · Copilot · Claude</small></div>
+            </div>
+            <div class="a-pill">
+              <div class="ap-icon">&#128200;</div>
+              <div><strong>2× Fast-Tracked</strong><br><small>Promoted in 3 years</small></div>
+            </div>
+            <div class="a-pill">
+              <div class="ap-icon">&#127973;</div>
+              <div><strong>Healthcare Domain</strong><br><small>Medicare &amp; Medicaid Expert</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TIMELINE / JOURNEY ═══ -->
+  <section id="timeline" class="sec sec-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">Career Journey</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="tl-wrap">
+        <div class="tl-axis"></div>
+
+        <!-- Entry 1 -->
+        <div class="tl-item tl-l reveal">
+          <div class="tl-card">
+            <div class="tl-date">Sept 2022 – 2023</div>
+            <div class="tl-role-title">Programmer Analyst Trainee</div>
+            <div class="tl-company">Project: Humana Provider IT · Team of 5</div>
+            <p class="tl-desc">Received KT on US Healthcare systems and completed intensive Full Stack training. Contributed real work from day one — enhanced <strong>7 SQL Stored Procedures</strong> per business requirements and <strong>automated 4 report generation processes</strong> using SPs to consolidate data across multiple tables. Built foundational skills through two training projects: Pension Management System &amp; Nerd Dinner Application.</p>
+            <div class="tl-chips"><span>REST APIs</span><span>SQL Server</span><span>Angular</span><span>7 SP Enhancements</span><span>4 Reports Automated</span></div>
+          </div>
+          <div class="tl-node"></div>
+        </div>
+
+        <!-- Promo 1 -->
+        <div class="tl-item tl-r tl-promo reveal">
+          <div class="tl-promo-pill">&#9650; Promoted · 2023</div>
+          <div class="tl-card tl-card-gold">
+            <div class="tl-date">2023 – 2025</div>
+            <div class="tl-role-title">Programmer Analyst</div>
+            <div class="tl-company">Revenue Forecast Portal · Full Stack Dev</div>
+            <p class="tl-desc">Promoted for high performance. Led development of an internal revenue forecasting system as part of a 3-person dev team — built 25+ REST APIs, Angular 18 dashboards, and implemented JWT/RBAC with 3-tier access control.</p>
+            <div class="tl-chips"><span>Angular 18</span><span>25+ APIs</span><span>JWT + RBAC</span><span>Azure SQL</span></div>
+          </div>
+          <div class="tl-node tl-node-gold"></div>
+        </div>
+
+        <!-- Promo 2 -->
+        <div class="tl-item tl-l tl-promo reveal">
+          <div class="tl-promo-pill tl-promo-current">&#9650; Promoted · 2025</div>
+          <div class="tl-card tl-card-current">
+            <div class="tl-date">2025 – Present &nbsp;<span class="current-badge">Current</span></div>
+            <div class="tl-role-title">Associate</div>
+            <div class="tl-company">Empire Batch · US Healthcare Public Exchange</div>
+            <p class="tl-desc">Maintaining a mission-critical platform for <strong>1M+ Medicare/Medicaid subscribers</strong>. Resolved 30+ critical bugs &amp; 15+ features deployed to production. Migrated Spring Batch from <strong>Java 8 → Java 21</strong> achieving ~20–30% runtime improvement with fewer job failures. Mentored junior devs and optimised SPs to eliminate deadlock issues.</p>
+            <div class="tl-chips"><span>1M+ Users</span><span>Java 8→21</span><span>Spring Batch</span><span>~25% Faster</span><span>Mentoring</span></div>
+          </div>
+          <div class="tl-node tl-node-current"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" class="sec">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">Technical Skills</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="skill-tabs reveal">
+        <button class="sk-tab active" data-tab="fe">Front-End</button>
+        <button class="sk-tab" data-tab="be">Back-End</button>
+        <button class="sk-tab" data-tab="do">DevOps &amp; Cloud</button>
+        <button class="sk-tab" data-tab="ai">AI &amp; Tools</button>
+      </div>
+      <div class="skill-panels">
+        <div class="sk-panel active" id="sk-fe">
+          <div class="sk-item reveal"><div class="sk-meta"><span>Angular 18</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>TypeScript</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>HTML5 / CSS3</span><span>88%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Bootstrap · Responsive Design</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div></div>
+        </div>
+        <div class="sk-panel" id="sk-be">
+          <div class="sk-item reveal"><div class="sk-meta"><span>Java 21 / Java 8</span><span>92%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:92%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Spring Boot / Spring Batch</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Microservices Architecture</span><span>83%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:83%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>SQL Server · Azure SQL · MySQL</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>REST API Design</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div></div>
+        </div>
+        <div class="sk-panel" id="sk-do">
+          <div class="sk-item reveal"><div class="sk-meta"><span>Azure DevOps CI/CD</span><span>88%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Git / GitHub</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Azure Cloud Services</span><span>76%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:76%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Nexus Repository Manager</span><span>78%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:78%"></div></div></div>
+        </div>
+        <div class="sk-panel" id="sk-ai">
+          <div class="sk-item reveal"><div class="sk-meta"><span>GitHub Copilot</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill sk-fill-gold" style="--w:85%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Spring AI / Gen AI</span><span>68%</span></div><div class="sk-bar"><div class="sk-fill sk-fill-gold" style="--w:68%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Claude AI</span><span>72%</span></div><div class="sk-bar"><div class="sk-fill sk-fill-gold" style="--w:72%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>Postman / Swagger</span><span>88%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div></div>
+          <div class="sk-item reveal"><div class="sk-meta"><span>IntelliJ IDEA / VS Code</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects" class="sec sec-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">Key Projects</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="proj-grid">
+
+        <div class="proj-card reveal" data-tilt>
+          <div class="proj-glow" style="--gc:#00B4FF"></div>
+          <div class="proj-top">
+            <div class="proj-icon">&#128202;</div>
+            <div class="proj-meta"><span class="proj-yr">2023 – 2025</span><span class="proj-badge">Programmer Analyst</span></div>
+          </div>
+          <h3 class="proj-title">Revenue Forecast Portal</h3>
+          <p class="proj-desc">Full-stack internal revenue forecasting system built with a 3-developer team. Features responsive Angular 18 dashboards with tab navigation, Excel import/export, JWT-secured 3-tier RBAC, and Microservices backend on Azure.</p>
+          <div class="proj-metrics">
+            <div class="pm"><div class="pm-n">25+</div><div class="pm-l">REST APIs</div></div>
+            <div class="pm"><div class="pm-n">3</div><div class="pm-l">Access Tiers</div></div>
+            <div class="pm"><div class="pm-n">0</div><div class="pm-l">Bugs Shipped</div></div>
+          </div>
+          <div class="proj-stack">
+            <span>Angular 18</span><span>Spring Boot</span><span>Microservices</span><span>Azure SQL</span><span>JWT/RBAC</span><span>Azure DevOps</span>
+          </div>
+        </div>
+
+        <div class="proj-card reveal" data-tilt>
+          <div class="proj-glow" style="--gc:#FFB347"></div>
+          <div class="proj-top">
+            <div class="proj-icon">&#127973;</div>
+            <div class="proj-meta"><span class="proj-yr">2022 – Present</span><span class="proj-badge proj-badge-gold">Associate</span></div>
+          </div>
+          <h3 class="proj-title">Empire Batch · US Healthcare Exchange</h3>
+          <p class="proj-desc">Mission-critical US Public Exchange platform for Medicare/Medicaid enrollment. Migrated Spring Batch from Java 8 → Java 21 achieving ~20–30% batch speed improvement with significant reduction in job failures. Resolved 30+ RCAs, shipped 15+ production features, mentored junior engineers on architecture, Git and debugging, and optimised core SPs to eliminate deadlock issues.</p>
+          <div class="proj-metrics">
+            <div class="pm"><div class="pm-n">1M+</div><div class="pm-l">Subscribers</div></div>
+            <div class="pm"><div class="pm-n">30+</div><div class="pm-l">RCA/Bugs Fixed</div></div>
+            <div class="pm"><div class="pm-n">~25%</div><div class="pm-l">Batch Speedup</div></div>
+          </div>
+          <div class="proj-stack">
+            <span>Java 21</span><span>Spring Batch</span><span>MySQL</span><span>Nexus</span><span>Azure DevOps</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS ═══ -->
+  <section id="certifications" class="sec">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title">Certifications</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <svg viewBox="0 0 22 22" width="34" height="34" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="10" height="10" fill="#F25022"/><rect x="12" y="0" width="10" height="10" fill="#7FBA00"/><rect x="0" y="12" width="10" height="10" fill="#00A4EF"/><rect x="12" y="12" width="10" height="10" fill="#FFB900"/></svg>
+            <div class="cert-badge-pill">Certified</div>
+          </div>
+          <div class="cert-issuer">Microsoft</div>
+          <div class="cert-name">Azure Fundamentals AZ-900</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <svg viewBox="0 0 22 22" width="34" height="34" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="10" height="10" fill="#F25022"/><rect x="12" y="0" width="10" height="10" fill="#7FBA00"/><rect x="0" y="12" width="10" height="10" fill="#00A4EF"/><rect x="12" y="12" width="10" height="10" fill="#FFB900"/></svg>
+            <div class="cert-badge-pill">Certified</div>
+          </div>
+          <div class="cert-issuer">Microsoft</div>
+          <div class="cert-name">SQL Server Database Design Masterclass</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <svg viewBox="0 0 44 44" width="34" height="34" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="22" r="22" fill="#A435F0"/><text x="22" y="30" font-family="Arial" font-size="20" font-weight="700" fill="white" text-anchor="middle">U</text></svg>
+            <div class="cert-badge-pill cert-udemy">Completed</div>
+          </div>
+          <div class="cert-issuer">Udemy</div>
+          <div class="cert-name">Java &amp; Spring Boot + Spring AI / Gen AI</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <svg viewBox="0 0 44 44" width="34" height="34" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="22" r="22" fill="#A435F0"/><text x="22" y="30" font-family="Arial" font-size="20" font-weight="700" fill="white" text-anchor="middle">U</text></svg>
+            <div class="cert-badge-pill cert-udemy">Completed</div>
+          </div>
+          <div class="cert-issuer">Udemy</div>
+          <div class="cert-name">GitHub Copilot — AI for Coding &amp; Dev</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <svg viewBox="0 0 44 44" width="34" height="34" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="22" r="22" fill="#A435F0"/><text x="22" y="30" font-family="Arial" font-size="20" font-weight="700" fill="white" text-anchor="middle">U</text></svg>
+            <div class="cert-badge-pill cert-udemy">Completed</div>
+          </div>
+          <div class="cert-issuer">Udemy</div>
+          <div class="cert-name">Complete Angular 2025 · Modern Front-End</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-top">
+            <svg viewBox="0 0 44 44" width="34" height="34" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="22" r="22" fill="#A435F0"/><text x="22" y="30" font-family="Arial" font-size="20" font-weight="700" fill="white" text-anchor="middle">U</text></svg>
+            <div class="cert-badge-pill cert-udemy">Completed</div>
+          </div>
+          <div class="cert-issuer">Udemy</div>
+          <div class="cert-name">Claude AI — Cowork, Claude Code &amp; Skills</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="sec sec-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-num">06</span>
+        <h2 class="sec-title">Let's Connect</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-l reveal">
+          <h3 class="contact-h">Open to MNC Opportunities</h3>
+          <p class="contact-sub">Targeting <strong>Software Engineer &amp; Senior Software Engineer</strong> roles (3–5 YOE) at product companies, service MNCs, and Indian unicorns — Amazon, Microsoft, Atlassian, PhonePe, Razorpay, Accenture, Capgemini.</p>
+          <div class="notice-strip">
+            <span class="notice-dot"></span>
+            <strong>Notice Period:</strong> &nbsp;90 days · Negotiable to 30–45 days
+          </div>
+          <div class="contact-items">
+            <a href="mailto:softprotechcoader@outlook.com" class="ci">
+              <div class="ci-icon">&#9993;</div>
+              <div><div class="ci-l">Email</div><div class="ci-v">softprotechcoader@outlook.com</div></div>
+            </a>
+            <a href="tel:+918299675866" class="ci">
+              <div class="ci-icon">&#128222;</div>
+              <div><div class="ci-l">Phone</div><div class="ci-v">(+91) 8299675866</div></div>
+            </a>
+            <a href="https://www.linkedin.com/in/ayush-vaibhav" target="_blank" class="ci">
+              <div class="ci-icon" style="font-family:'Exo 2',sans-serif;font-size:14px;font-weight:700">in</div>
+              <div><div class="ci-l">LinkedIn</div><div class="ci-v">linkedin.com/in/ayush-vaibhav</div></div>
+            </a>
+            <a href="https://github.com/softprotechcoader/softprotechcoader" target="_blank" class="ci">
+              <div class="ci-icon" style="font-family:'Exo 2',sans-serif;font-size:11px;font-weight:700">GH</div>
+              <div><div class="ci-l">GitHub</div><div class="ci-v">softprotechcoader</div></div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-r reveal">
+          <div class="profile-card">
+            <div class="pc-header">Quick Profile</div>
+            <div class="pc-row"><span>Current Role</span><strong>Associate, Cognizant</strong></div>
+            <div class="pc-row"><span>Experience</span><strong>3+ Years (Sept 2022)</strong></div>
+            <div class="pc-row"><span>Location</span><strong>Bengaluru, India</strong></div>
+            <div class="pc-row"><span>Target Roles</span><strong>SWE / Senior SWE</strong></div>
+            <div class="pc-row"><span>Notice Period</span><strong>90 days (neg. 30–45)</strong></div>
+            <div class="pc-row"><span>Education</span><strong>B.Tech · KIIT · 7.82 CGPA</strong></div>
+            <div class="pc-row pc-row-last"><span>Status</span><strong class="avail-text"><span class="avail-dot-sm"></span>Open to Opportunities</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg viewBox="0 0 56 56" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="flg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00CFFF"/><stop offset="100%" stop-color="#0055CC"/></linearGradient></defs>
+          <polygon points="28,3 51,15.5 51,40.5 28,53 5,40.5 5,15.5" fill="#04091A" stroke="url(#flg)" stroke-width="1.5"/>
+          <text x="28" y="34" font-family="Orbitron,monospace" font-size="13" font-weight="700" fill="url(#flg)" text-anchor="middle">&lt;S/&gt;</text>
+        </svg>
+        <span>SoftproTech<em>coder</em></span>
+      </div>
+      <div class="footer-mid">&#169; 2025 Ayush Vaibhav &nbsp;&#183;&nbsp; Built with passion &amp; Java &#9749;</div>
+      <div class="footer-links">
+        <a href="https://github.com/softprotechcoader/softprotechcoader" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ayush-vaibhav" target="_blank">LinkedIn</a>
+        <a href="mailto:softprotechcoader@outlook.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

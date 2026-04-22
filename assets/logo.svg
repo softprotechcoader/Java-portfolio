@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 96">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00CFFF"/>
+      <stop offset="100%" stop-color="#0055CC"/>
+    </linearGradient>
+    <linearGradient id="lgt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8F4FF"/>
+      <stop offset="100%" stop-color="#AAD4FF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Hex outer -->
+  <polygon points="48,5 87,27 87,70 48,92 9,70 9,27" fill="#04091A" stroke="url(#lg)" stroke-width="2.2" filter="url(#glow)"/>
+  <!-- Hex inner ring -->
+  <polygon points="48,18 76,34 76,62 48,78 20,62 20,34" fill="none" stroke="#00B4FF" stroke-width="0.6" opacity="0.35"/>
+  <!-- Corner node dots -->
+  <circle cx="48" cy="5" r="2.5" fill="#00B4FF" opacity="0.9" filter="url(#glow)"/>
+  <circle cx="9" cy="27" r="2.5" fill="#00B4FF" opacity="0.9" filter="url(#glow)"/>
+  <circle cx="87" cy="70" r="2.5" fill="#00B4FF" opacity="0.9" filter="url(#glow)"/>
+  <!-- Circuit traces -->
+  <line x1="9" y1="27" x2="1" y2="22" stroke="#00B4FF" stroke-width="1.4" opacity="0.6"/>
+  <circle cx="1" cy="22" r="2" fill="#00B4FF" opacity="0.8"/>
+  <line x1="87" y1="70" x2="95" y2="75" stroke="#00B4FF" stroke-width="1.4" opacity="0.6"/>
+  <circle cx="95" cy="75" r="2" fill="#00B4FF" opacity="0.8"/>
+  <line x1="48" y1="5" x2="48" y2="0" stroke="#00B4FF" stroke-width="1.4" opacity="0.6"/>
+  <!-- Small circuit squares -->
+  <rect x="44" y="35" width="3" height="3" fill="#00B4FF" opacity="0.4" transform="rotate(45 45.5 36.5)"/>
+  <rect x="28" y="52" width="2.5" height="2.5" fill="#00B4FF" opacity="0.3" transform="rotate(45 29.25 53.25)"/>
+  <rect x="63" y="44" width="2.5" height="2.5" fill="#00B4FF" opacity="0.3" transform="rotate(45 64.25 45.25)"/>
+  <!-- Code mark -->
+  <text x="48" y="58" font-family="Orbitron, monospace" font-size="19" font-weight="900" fill="url(#lg)" text-anchor="middle" filter="url(#glow)">&lt;S/&gt;</text>
+
+  <!-- Wordmark primary -->
+  <text x="112" y="46" font-family="Orbitron, monospace" font-size="17" font-weight="700" fill="url(#lgt)" letter-spacing="0.5">SoftproTech</text>
+  <!-- Wordmark accent -->
+  <text x="112" y="67" font-family="Orbitron, monospace" font-size="17" font-weight="700" fill="url(#lg)" letter-spacing="0.5" filter="url(#glow)">coder</text>
+  <!-- Divider line -->
+  <line x1="112" y1="73" x2="248" y2="73" stroke="url(#lg)" stroke-width="0.6" opacity="0.5"/>
+  <!-- Tagline -->
+  <text x="112" y="85" font-family="DM Sans, Arial, sans-serif" font-size="8.5" fill="#5A8AB0" letter-spacing="2.5" font-weight="400">FULL STACK ENGINEER</text>
+</svg>
